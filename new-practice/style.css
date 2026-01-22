@@ -1,0 +1,61 @@
+body{
+padding: 0;
+margin: 0;
+background-color: lightcoral;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.btn1, .btn2, .reset{
+    padding: 15px;
+    background-color: lightgreen;
+    color: white;
+    box-shadow: 3px 4px 4px black;
+    color: black;
+    font-weight: 500px;
+    font-size: 20px;
+}
+
+h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.btn1:hover{
+    background-color: darkolivegreen;
+    color: aqua;
+    font-weight: bolder;
+    transition: 0.3s ease-in-out;
+
+     
+}
+
+.btn2:hover{
+    background-color: darkolivegreen;
+    color: aqua;
+    font-weight: bolder;
+    transition: 0.3s ease-in-out;
+}
+
+.reset:hover{
+    background-color: darkolivegreen;
+    color: aqua;
+    font-weight: bolder;
+    transition: 0.3s ease-in-out;
+}
+
+.btn-box{
+    display: flex;
+    gap: 15px;
+}
+
+
+
+
